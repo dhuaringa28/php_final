@@ -1,0 +1,32 @@
+body { 
+font-family: sans-serif;
+background: #f0f0f0;
+text-align: center; 
+}
+
+.container {
+max-width: 500px;
+margin: 50px auto;
+padding: 20px;
+background: white;
+border-radius: 8px; 
+}
+
+input[type="text"],
+input[type="email"] {
+width: calc(100% - 22px);
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 4px; 
+}
+        
+.btn-actualizar {
+background: #007BFF;
+color: white;
+border: none;
+padding: 10px 15px;
+cursor: pointer;
+border-radius: 4px;
+}
+    
